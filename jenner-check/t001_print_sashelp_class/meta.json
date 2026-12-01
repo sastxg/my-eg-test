@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_print_sashelp_class",
+  "source_file": "printSASHELP_CLASS.sas",
+  "source_blob_sha": "a59b3a1c86108fe181871eb13835853ad89333cc",
+  "source_commit": "d1644499dd8b41ea61b470d18ed03f8395562389",
+  "notes": "PROC PRINT of sashelp.class filtered to sex=F; script is a byte-identical copy, no edits"
+}

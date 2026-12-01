@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cowboy_hat",
+  "source_file": "Cowboy.sas",
+  "source_blob_sha": "869e7d5b3840eba3b79a0f677afa78d3b960ce48",
+  "source_commit": "d1644499dd8b41ea61b470d18ed03f8395562389",
+  "notes": "DATA step surface z=sin(sqrt(x*x+y*y)) plotted with PROC G3D; script is a byte-identical copy, no edits"
+}
